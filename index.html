@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff3e5">
+  <meta name="description" content="傳奇農產品，以細心栽培的台灣香菇，連結土地與日常。">
+  <title>傳奇農產品｜每一朵，都有土地的心意</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#223d2d;--moss:#486746;--leaf:#739264;--lime:#d8e88c;--cream:#f6f5eb;--paper:#fffdf6;--ink:#25312a;--muted:#72796f;--line:#dce1d3;--orange:#d9824b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--cream);font-family:"Noto Sans TC",sans-serif;-webkit-font-smoothing:antialiased}
+    button,a{font:inherit}button{color:inherit}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+    .topline{height:7px;background:var(--forest)}.nav{position:sticky;z-index:20;top:0;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:15px clamp(20px,6vw,90px);background:#f6f5ebed;border-bottom:1px solid #223d2d18;backdrop-filter:blur(14px)}
+    .brand{display:flex;gap:10px;align-items:center;color:var(--forest);font-weight:900;letter-spacing:.06em;white-space:nowrap}.brand-mark{display:grid;width:36px;height:36px;place-items:center;border-radius:50%;background:var(--lime);font-size:19px}
+    .nav-links{display:flex;gap:clamp(16px,3vw,40px);align-items:center;font-size:12px;font-weight:700}.nav-links a:hover{color:var(--orange)}.nav-cta{padding:10px 16px;border-radius:99px;color:white;background:var(--forest);font-size:12px;font-weight:700}
+    .hero{position:relative;display:grid;grid-template-columns:1fr .94fr;min-height:620px;overflow:hidden;background:radial-gradient(ellipse at 4% 99%,#d8e88c77,transparent 34%),linear-gradient(110deg,#f7f5e9,#e9ebd7)}
+    .hero-copy{position:relative;z-index:1;align-self:center;padding:74px 4vw 82px clamp(22px,9vw,135px)}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--moss);font-size:10px;font-weight:800;letter-spacing:.15em}.eyebrow:before{width:25px;height:2px;background:var(--orange);content:""}
+    h1{margin:24px 0 18px;color:var(--forest);font-size:clamp(46px,6vw,80px);line-height:1.18;letter-spacing:-.055em;font-weight:900}h1 em{position:relative;color:var(--moss);font-style:normal;white-space:nowrap}h1 em:after{position:absolute;z-index:-1;right:0;bottom:1px;left:3px;height:14px;border-radius:20px;background:var(--lime);content:"";transform:rotate(-2deg)}
+    .hero-desc{max-width:460px;color:#626b5d;font-size:14px;line-height:2}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{display:inline-flex;min-height:46px;align-items:center;justify-content:center;gap:9px;padding:0 21px;border:1px solid var(--forest);border-radius:99px;font-size:12px;font-weight:800;transition:transform .2s,background .2s;cursor:pointer}.btn:hover{transform:translateY(-3px)}.btn-primary{color:white;background:var(--forest)}.btn-primary:hover{background:var(--moss)}.btn-quiet{color:var(--forest);background:transparent}.btn-quiet:hover{background:#e9eddf}
+    .hero-note{display:flex;align-items:center;gap:10px;margin-top:38px;color:#6f786a;font-size:10px;letter-spacing:.04em}.hero-note span{display:grid;width:27px;height:27px;place-items:center;border:1px solid #b9c4ae;border-radius:50%;color:var(--moss);font-size:14px}
+    .hero-visual{position:relative;display:grid;min-height:560px;align-items:center;justify-items:center;padding:35px 48px 45px 0}.hero-photo{position:absolute;inset:8% 8% 8% 4%;overflow:hidden;border-radius:48% 48% 44% 44%/43% 43% 39% 39%;background:#8a9b6c;box-shadow:0 22px 65px #31412829}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.85)}.hero-photo:after{position:absolute;inset:0;background:linear-gradient(0deg,#1f352c4d,transparent 52%);content:""}
+    .hero-stamp{position:absolute;top:11%;right:5%;z-index:2;display:grid;width:90px;height:90px;align-content:center;justify-items:center;border:1px solid #ffffffb3;border-radius:50%;color:white;background:var(--forest);box-shadow:0 10px 30px #203b2d35;transform:rotate(8deg)}.hero-stamp strong{font-size:23px;line-height:1.2}.hero-stamp small{margin-top:3px;font-size:8px;letter-spacing:.1em}
+    .mascot{position:absolute;right:-3%;bottom:4%;z-index:3;display:block;width:min(49%,285px);padding:0;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 14px 14px #43301f26);transform-origin:50% 95%;transition:transform .3s}.mascot:hover{transform:translateY(-5px) rotate(-2deg)}.mascot svg{display:block;width:100%;height:auto;overflow:visible}.mascot.is-patting{animation:bounce .52s ease}
+    @keyframes bounce{0%,100%{transform:translateY(0) rotate(0)}38%{transform:translateY(-25px) rotate(-8deg)}72%{transform:translateY(1px) rotate(5deg)}}
+    .mascot-hint{position:absolute;right:8%;bottom:5%;z-index:4;padding:9px 13px;border:1px solid #e1e4d3;border-radius:40px 40px 4px 40px;color:var(--forest);background:var(--paper);box-shadow:0 5px 20px #25312a14;font-size:10px;font-weight:700;animation:float 3s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-6px)}}.sparkle{position:absolute;z-index:4;color:var(--orange);font-size:24px;pointer-events:none;animation:rise 1s ease forwards}@keyframes rise{to{transform:translateY(-42px) rotate(40deg) scale(.4);opacity:0}}
+    .marquee{overflow:hidden;color:white;background:var(--forest)}.marquee-inner{display:flex;width:max-content;align-items:center;gap:33px;padding:14px 0;animation:drift 38s linear infinite}.marquee span{font-size:10px;font-weight:600;letter-spacing:.15em}.marquee b{color:var(--lime);font-size:16px}@keyframes drift{to{transform:translateX(-50%)}}
+    .section{padding:96px clamp(22px,8vw,118px)}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:36px}.section-kicker{margin:0 0 10px;color:var(--moss);font-size:10px;font-weight:800;letter-spacing:.17em}h2{margin:0;color:var(--forest);font-size:clamp(32px,4.2vw,50px);line-height:1.25;letter-spacing:-.04em;font-weight:900}.heading-aside{max-width:290px;margin:0 0 3px;color:var(--muted);font-size:12px;line-height:1.9}
+    .variety-section{background:var(--paper)}.variety-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.variety-card{overflow:hidden;border:1px solid #e7e8dd;border-radius:18px;background:white;transition:transform .25s,box-shadow .25s}.variety-card:hover{transform:translateY(-6px);box-shadow:0 16px 35px #24362713}
+    .variety-image{position:relative;height:205px;overflow:hidden;background:#e6e8d6}.variety-image img,.gift-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.variety-card:hover img,.gift-card:hover img{transform:scale(1.06)}.variety-image:after{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#1e332b66);content:""}.image-number{position:absolute;right:14px;bottom:12px;z-index:1;color:white;font-size:10px;letter-spacing:.1em}
+    .variety-body{padding:18px 18px 20px}.variety-type{color:var(--orange);font-size:9px;font-weight:800;letter-spacing:.15em}.variety-body h3{margin:6px 0 8px;color:var(--forest);font-size:19px;font-weight:900}.variety-body p{min-height:46px;margin:0;color:var(--muted);font-size:11px;line-height:1.8}.texture-line{display:flex;align-items:center;gap:8px;margin-top:14px;color:var(--moss);font-size:9px;font-weight:700}.texture-line:before{width:20px;height:1px;background:var(--leaf);content:""}
+    .story{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(42px,8vw,110px);align-items:center;background:#e9eddf}.story-visual{position:relative;min-height:420px}.story-photo{position:absolute;inset:0 7% 4% 0;overflow:hidden;border-radius:42% 42% 15px 15px;background:#bbc69d}.story-photo img{width:100%;height:100%;object-fit:cover}.story-photo:after{position:absolute;inset:0;background:linear-gradient(0deg,#1f3c2b35,transparent 54%);content:""}
+    .story-label{position:absolute;right:0;bottom:0;z-index:1;max-width:185px;padding:16px 18px;color:var(--forest);background:var(--lime);font-size:11px;font-weight:800;line-height:1.7;transform:rotate(2deg)}.story-copy h2{margin-bottom:20px}.story-copy>p:not(.section-kicker){color:#5f6a5c;font-size:13px;line-height:2.05}.story-copy blockquote{margin:25px 0 0;padding-left:18px;border-left:2px solid var(--orange);color:var(--forest);font-size:14px;font-weight:700;line-height:1.9}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:31px}.value{padding-top:14px;border-top:1px solid #c5cebd}.value strong{display:block;color:var(--forest);font-size:11px}.value span{display:block;margin-top:5px;color:var(--muted);font-size:9px}
+    .gifts{background:#f7f5ea}.gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gift-card{overflow:hidden;border-radius:19px;background:var(--paper)}.gift-image{position:relative;height:clamp(205px,25vw,315px);overflow:hidden;background:#e5e6d9}.gift-tag{position:absolute;top:14px;left:14px;padding:7px 11px;border-radius:30px;color:var(--forest);background:#f6f5ebed;font-size:9px;font-weight:800}
+    .gift-copy{display:flex;align-items:center;justify-content:space-between;gap:13px;padding:17px 18px}.gift-copy h3{margin:0;color:var(--forest);font-size:14px;font-weight:900}.gift-copy p{margin:5px 0 0;color:var(--muted);font-size:9px}.save-button{flex:0 0 auto;display:grid;width:38px;height:38px;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--moss);background:transparent;font-size:18px;cursor:pointer;transition:color .2s,background .2s}.save-button:hover,.save-button.is-saved{color:white;background:var(--forest);border-color:var(--forest)}.gift-footnote{margin:20px 0 0;color:#7c8176;font-size:9px;text-align:center}
+    .visit{position:relative;overflow:hidden;padding:80px clamp(22px,8vw,118px);color:white;background:var(--forest)}.visit:after{position:absolute;top:-190px;right:-30px;width:410px;height:410px;border:1px solid #ffffff1c;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff07;content:""}.visit-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:30px}.visit .section-kicker{color:var(--lime)}.visit h2{color:white}.visit p:not(.section-kicker){max-width:475px;margin:15px 0 0;color:#c7d1c4;font-size:12px;line-height:1.9}.visit .btn{flex:0 0 auto;color:var(--forest);border-color:var(--lime);background:var(--lime)}
+    footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px clamp(22px,8vw,118px);color:#bfcaba;background:#1b3325;font-size:9px}.footer-brand{color:white;font-size:12px;font-weight:900;letter-spacing:.07em}
+    .toast{position:fixed;right:22px;bottom:22px;z-index:60;max-width:calc(100vw - 44px);padding:14px 19px;border-radius:12px;color:white;background:var(--forest);box-shadow:0 10px 30px #1028193b;font-size:11px;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .25s,transform .25s}.toast.show{opacity:1;transform:translateY(0)}
+    @media(max-width:850px){.hero{grid-template-columns:1fr .85fr;min-height:550px}.hero-copy{padding-left:6vw}.hero-visual{min-height:480px;padding-right:10px}.hero-stamp{right:0;width:76px;height:76px}.hero-stamp strong{font-size:19px}.mascot{right:-2%;width:53%}.variety-grid{grid-template-columns:repeat(2,1fr)}.variety-image{height:225px}.story{gap:40px}.story-visual{min-height:360px}}
+    @media(max-width:620px){.nav{padding:11px 17px}.nav-links{gap:13px;font-size:10px}.nav-links a:nth-child(2){display:none}.nav-cta{padding:9px 11px;font-size:10px}.brand{font-size:12px}.brand-mark{width:31px;height:31px}.hero{display:flex;min-height:auto;flex-direction:column}.hero-copy{padding:60px 24px 18px}h1{margin:18px 0 13px;font-size:clamp(47px,13vw,70px)}.hero-desc{font-size:12px}.hero-note{margin-top:25px}.hero-visual{min-height:380px;padding:0 32px 20px}.hero-photo{inset:2% 12% 7% 6%}.mascot{right:2%;bottom:4%;width:45%}.mascot-hint{right:8%;bottom:6%;padding:7px 10px;font-size:9px}.section{padding:70px 20px}.section-heading{align-items:start;flex-direction:column;gap:12px;margin-bottom:24px}.heading-aside{max-width:360px;font-size:11px}h2{font-size:35px}.variety-grid{gap:10px}.variety-image{height:152px}.variety-body{padding:13px 12px 15px}.variety-body h3{font-size:16px}.variety-body p{min-height:59px;font-size:10px}.texture-line{font-size:8px}.story{grid-template-columns:1fr;gap:32px}.story-visual{min-height:325px}.story-copy h2{font-size:33px}.story-copy>p:not(.section-kicker){font-size:12px}.values{gap:8px}.value strong{font-size:9px}.value span{font-size:8px}.gift-grid{grid-template-columns:1fr;gap:12px}.gift-card{display:grid;grid-template-columns:42% 1fr;align-items:center}.gift-image{height:138px}.gift-copy{padding:13px 11px}.gift-copy h3{font-size:12px}.gift-copy p{font-size:8px}.gift-tag{top:8px;left:8px;padding:5px 8px;font-size:8px}.save-button{width:33px;height:33px}.visit{padding:64px 22px}.visit-inner{align-items:start;flex-direction:column}.visit .btn{min-height:43px}footer{align-items:start;flex-direction:column;padding:21px;line-height:1.8}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="傳奇農產品首頁"><span class="brand-mark">🍄</span>傳奇農產品</a>
+    <nav class="nav-links" aria-label="主要導覽"><a href="#varieties">香菇圖鑑</a><a href="#story">我們的日常</a><a href="#gifts">伴手禮</a></nav>
+    <a class="nav-cta" href="#gifts">♡ 送禮靈感</a>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><span class="eyebrow">A LITTLE MUSHROOM, A LOT OF HEART</span>
+        <h1 id="hero-title">從一朵香菇<br>認識土地的<em>傳奇</em></h1>
+        <p class="hero-desc">好味道，從來不是偶然。從土地、菌種到每天的細心照料，讓每一朵香菇都帶著自然的心意，走進你的日常。</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#varieties">探索香菇圖鑑 <span>↘</span></a><a class="btn btn-quiet" href="#story">看看我們的故事</a></div>
+        <div class="hero-note"><span>✳</span> 台灣好菇，陪你發現日常的好滋味</div>
+      </div>
+      <div class="hero-visual" aria-label="森林裡的香菇與品牌吉祥物">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="森林裡的香菇" fetchpriority="high"></div>
+        <div class="hero-stamp"><strong>土地<br>的禮物</strong><small>GROWN WITH CARE</small></div>
+        <button class="mascot" id="mascot" type="button" aria-label="摸摸香菇精靈的頭">
+          <svg viewBox="0 0 320 360" role="img" aria-label="戴藍色領巾、拿著嫩芽的香菇精靈">
+            <defs><linearGradient id="cap" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#b64b32"/><stop offset="1" stop-color="#78301f"/></linearGradient><linearGradient id="skin" x1=".2" x2=".8" y1="0" y2="1"><stop stop-color="#ffe7bd"/><stop offset="1" stop-color="#eebc82"/></linearGradient></defs>
+            <ellipse cx="162" cy="340" rx="105" ry="13" fill="#30492c" opacity=".16"/>
+            <path d="M98 203Q83 231 73 281Q62 309 92 321L123 316Q143 301 138 271L150 221Z" fill="url(#skin)" stroke="#72412e" stroke-width="5"/>
+            <path d="M192 209Q221 225 242 265L270 253Q282 248 289 261Q296 277 282 289L262 303Q244 314 227 300L176 266Z" fill="url(#skin)" stroke="#72412e" stroke-width="5"/>
+            <path d="M113 277Q102 307 105 326Q85 331 87 345Q100 356 137 349Q154 346 151 330L147 296Z" fill="#e8b87f" stroke="#72412e" stroke-width="5"/>
+            <path d="M178 286Q185 312 202 333Q208 349 232 348Q260 349 271 338Q273 325 249 313L225 285Z" fill="#e8b87f" stroke="#72412e" stroke-width="5"/>
+            <path d="M80 172Q83 108 119 90Q151 74 207 88Q248 97 249 161L232 256Q215 284 170 286Q127 286 100 257Z" fill="url(#skin)" stroke="#72412e" stroke-width="5"/>
+            <path d="M47 175Q31 145 49 108Q76 48 158 29Q243 10 283 68Q307 103 280 157Q259 187 228 177Q192 158 164 162Q119 162 86 190Q63 194 47 175Z" fill="url(#cap)" stroke="#632819" stroke-width="6"/>
+            <path d="M73 166Q111 125 166 128Q225 127 268 165Q248 188 220 181Q188 164 161 165Q120 165 88 191Z" fill="#f3d09d" stroke="#79402c" stroke-width="5"/>
+            <path d="M88 160Q99 144 109 140M125 143L124 131M152 138L150 127M181 140L184 129M210 148L218 136M236 158L247 150" fill="none" stroke="#d5a76f" stroke-width="4" stroke-linecap="round"/>
+            <path d="M102 70Q116 48 132 62Q137 75 121 83Q106 89 102 70ZM179 45Q197 28 214 43Q222 59 203 63Q185 64 179 45ZM246 85Q261 72 274 86Q276 101 263 102Q248 101 246 85Z" fill="#ffd9a8"/>
+            <path d="M130 197Q134 180 147 181Q160 183 160 203Q158 224 145 227Q131 222 130 197ZM191 203Q195 185 209 188Q223 191 223 211Q220 231 207 234Q192 228 191 203Z" fill="#39261f"/>
+            <ellipse cx="145" cy="192" rx="5" ry="7" fill="white"/><ellipse cx="207" cy="199" rx="5" ry="7" fill="white"/>
+            <path d="M161 240Q177 250 197 239Q194 262 178 265Q164 261 161 240Z" fill="#bb5543" stroke="#713126" stroke-width="4" stroke-linejoin="round"/>
+            <ellipse cx="119" cy="234" rx="11" ry="7" fill="#e98f72" opacity=".72"/><ellipse cx="222" cy="244" rx="11" ry="7" fill="#e98f72" opacity=".72"/>
+            <path d="M104 245Q82 217 67 201Q55 188 46 197Q35 208 48 225L72 258Q86 274 104 267Z" fill="url(#skin)" stroke="#72412e" stroke-width="5"/>
+            <path d="M134 272Q166 293 202 268L191 310L167 298L150 321Z" fill="#24609a" stroke="#183e67" stroke-width="5"/><path d="M144 278Q169 292 193 277L180 294L167 303L152 292Z" fill="#3779b4"/>
+            <path d="M248 254Q246 228 261 205M259 225Q236 222 232 205Q252 195 266 210Q277 193 293 198Q291 218 269 225" fill="#80ad40" stroke="#345a31" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M260 214Q262 225 261 245" stroke="#47723b" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div class="mascot-hint" id="mascot-hint">摸摸我的頭 ✨</div>
+      </div>
+    </section>
+    <div class="marquee" aria-hidden="true"><div class="marquee-inner"><span>GROWN SLOW, SHARED WITH LOVE</span><b>✳</b><span>一朵香菇，一份土地的心意</span><b>✳</b><span>GOOD FOOD STARTS WITH GOOD CARE</span><b>✳</b><span>傳奇農產品・台灣香菇</span><b>✳</b><span>GROWN SLOW, SHARED WITH LOVE</span><b>✳</b><span>一朵香菇，一份土地的心意</span><b>✳</b><span>GOOD FOOD STARTS WITH GOOD CARE</span><b>✳</b><span>傳奇農產品・台灣香菇</span><b>✳</b></div></div>
+    <section class="section variety-section" id="varieties">
+      <div class="section-heading"><div><p class="section-kicker">MUSHROOM FIELD NOTES · 01</p><h2>香菇小小圖鑑</h2></div><p class="heading-aside">同樣是香菇，長相、香氣和口感都有自己的個性。認識菇菇家族的成員吧。</p></div>
+      <div class="variety-grid">
+        <article class="variety-card"><div class="variety-image"><img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="鮮香菇" loading="lazy"><span class="image-number">NO. 01</span></div><div class="variety-body"><span class="variety-type">FRESH &amp; JUICY</span><h3>鮮香菇</h3><p>厚實柔嫩、香氣清新，煮湯快炒都嚐得到鮮甜。</p><span class="texture-line">軟嫩・百搭日常</span></div></article>
+        <article class="variety-card"><div class="variety-image"><img src="https://images.unsplash.com/photo-1603909223429-69bb7101f420?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="花菇" loading="lazy"><span class="image-number">NO. 02</span></div><div class="variety-body"><span class="variety-type">NATURAL PATTERN</span><h3>花菇</h3><p>菇傘綻開自然花紋，口感厚實，香氣濃郁迷人。</p><span class="texture-line">肉厚・餐桌主角</span></div></article>
+        <article class="variety-card"><div class="variety-image"><img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="冬菇" loading="lazy"><span class="image-number">NO. 03</span></div><div class="variety-body"><span class="variety-type">SMALL &amp; MIGHTY</span><h3>冬菇</h3><p>寒涼季節慢慢長成，菇傘緊實，燉煮後風味深厚。</p><span class="texture-line">扎實・慢燉好夥伴</span></div></article>
+        <article class="variety-card"><div class="variety-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="香菇切片料理" loading="lazy"><span class="image-number">NO. 04</span></div><div class="variety-body"><span class="variety-type">READY TO COOK</span><h3>香菇切片</h3><p>切片容易入味，加入麵食或便當就是熟悉的好滋味。</p><span class="texture-line">快速料理・新手友善</span></div></article>
+      </div>
+    </section>
+    <section class="section story" id="story">
+      <div class="story-visual"><div class="story-photo"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="晨光灑落在翠綠山林間" loading="lazy"></div><div class="story-label">從土地出發<br>把心意，好好種進香菇裡。</div></div>
+      <div class="story-copy"><p class="section-kicker">OUR STORY · CARE IN EVERY STEP</p><h2>每一朵好菇<br>都有一段日常。</h2><p>從認識土地、了解香菇的生長，到用心做好每一個栽培環節，我們相信，美味不是偶然，而是來自每一天的細心照料，以及對品質始終如一的堅持。</p><p>希望每一朵香菇不只是餐桌上的食材，更是連結土地與人、自然與生活的橋梁。這份心意，就是「傳奇」想和你分享的故事。</p><blockquote>「好好照顧每一個小細節，<br>土地就會用好味道回答你。」</blockquote><div class="values"><div class="value"><strong>01 · 認識土地</strong><span>從風土開始學習</span></div><div class="value"><strong>02 · 細心栽培</strong><span>用時間照料每一朵</span></div><div class="value"><strong>03 · 分享好味</strong><span>把自然帶進生活</span></div></div></div>
+    </section>
+    <section class="section gifts" id="gifts">
+      <div class="section-heading"><div><p class="section-kicker">LITTLE GIFTS, BIG FEELINGS · 02</p><h2>把菇菇心意帶回家</h2></div><p class="heading-aside">送給朋友、帶去分享，或留一份給自己。收藏喜歡的伴手禮靈感，讓好味道成為下一個小驚喜。</p></div>
+      <div class="gift-grid">
+        <article class="gift-card"><div class="gift-image"><img src="https://images.unsplash.com/photo-1603909223429-69bb7101f420?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="乾燥香菇的自然質感" loading="lazy"><span class="gift-tag">山林風味</span></div><div class="gift-copy"><div><h3>山林香菇禮盒</h3><p>把土地的香氣，仔細包裝起來。</p></div><button class="save-button" aria-label="收藏山林香菇禮盒" aria-pressed="false" data-item="山林香菇禮盒">♡</button></div></article>
+        <article class="gift-card"><div class="gift-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="香菇入菜的暖心料理" loading="lazy"><span class="gift-tag">暖心料理</span></div><div class="gift-copy"><div><h3>香菇暖心組</h3><p>一碗熱呼呼的湯，就是最好的問候。</p></div><button class="save-button" aria-label="收藏香菇暖心組" aria-pressed="false" data-item="香菇暖心組">♡</button></div></article>
+        <article class="gift-card"><div class="gift-image"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="一桌豐盛健康的家常餐食" loading="lazy"><span class="gift-tag">日常分享</span></div><div class="gift-copy"><div><h3>菇菇分享包</h3><p>和同學、家人一起打開好滋味。</p></div><button class="save-button" aria-label="收藏菇菇分享包" aria-pressed="false" data-item="菇菇分享包">♡</button></div></article>
+      </div><p class="gift-footnote">伴手禮為品牌展示情境。點選愛心，收藏喜歡的靈感。</p>
+    </section>
+    <section class="visit"><div class="visit-inner"><div><p class="section-kicker">A GOOD THING GROWS WITH CARE</p><h2>今天，也好好吃一朵香菇吧。</h2><p>從一朵香菇開始，發現土地、食物和生活之間的連結。你的下一道料理，會想加上哪一種菇菇呢？</p></div><a class="btn" href="#varieties">回去認識菇菇 <span>↑</span></a></div></section>
+  </main>
+  <footer><a class="footer-brand" href="#top">🍄 傳奇農產品</a><span>把土地的心意，分享給每一個日常。　© 2026 傳奇農產品</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const toast=document.getElementById("toast");let toastTimer;
+    function showToast(message){toast.textContent=message;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("show"),2400)}
+    const mascot=document.getElementById("mascot"),hint=document.getElementById("mascot-hint");
+    mascot.addEventListener("click",event=>{mascot.classList.remove("is-patting");void mascot.offsetWidth;mascot.classList.add("is-patting");hint.textContent=["嘿嘿，好舒服！","收到你的摸摸了！","今天也要有好心情！"][Math.floor(Math.random()*3)];showToast("香菇精靈開心地晃了晃 🍄");const rect=mascot.getBoundingClientRect(),sparkle=document.createElement("span");sparkle.className="sparkle";sparkle.setAttribute("aria-hidden","true");sparkle.textContent="✦";sparkle.style.left=(event.clientX?event.clientX-rect.left:rect.width/2)+"px";sparkle.style.top=(event.clientY?event.clientY-rect.top:0)+"px";mascot.append(sparkle);setTimeout(()=>sparkle.remove(),1000)});
+    document.querySelectorAll(".save-button").forEach(button=>button.addEventListener("click",()=>{const saved=button.getAttribute("aria-pressed")==="true";button.setAttribute("aria-pressed",String(!saved));button.classList.toggle("is-saved",!saved);button.textContent=saved?"♡":"♥";showToast((saved?"已取消收藏「":"已收藏「")+button.dataset.item+(saved?"」":"」的送禮靈感"))}));
+  </script>
+</body>
+</html>
